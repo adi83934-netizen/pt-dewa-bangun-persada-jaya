@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT DEWA BANGUN PERSADA JAYA | Konstruksi, aRenovasi & Sewa Alat Berat</title>
+  <meta name="description" content="PT PT DEWA BANGUN PERSADA JAYA melayani jasa konstruksi, renovasi bangunan, dan sewa alat berat dengan tim profesional, hasil berkualitas, dan pengerjaan tepat waktu." />
+  <meta name="keywords" content="konstruksi, renovasi, sewa alat berat, kontraktor, pembangunan gedung, jasa bangun rumah, excavator, bulldozer" />
+  <meta name="author" content="PT DEWA BANGUN PERSADA JAYA" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="PT DEWA BANGUN PERSADA JAYA" />
+  <meta property="og:description" content="Solusi terpercaya untuk konstruksi, renovasi, dan sewa alat berat." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+
+  <style>
+    :root {
+      --primary: #0f2747;
+      --primary-dark: #0a1b31;
+      --secondary: #f58220;
+      --secondary-dark: #d96b0c;
+      --light: #f5f7fb;
+      --white: #ffffff;
+      --text: #243043;
+      --muted: #667085;
+      --border: #dbe3ef;
+      --shadow: 0 10px 30px rgba(15, 39, 71, 0.12);
+      --radius: 18px;
+      --container: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(92%, var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      max-width: 760px;
+      margin: 0 auto 45px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-primary:hover {
+      background: var(--secondary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--white);
+      color: var(--white);
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--primary);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(15, 39, 71, 0.96);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--white);
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
+    .logo span {
+      color: var(--secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #dce6f5;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--secondary);
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(10, 27, 49, 0.72), rgba(10, 27, 49, 0.78)),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--white);
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 8px 14px;
+      background: rgba(245, 130, 32, 0.15);
+      color: #ffd7b0;
+      border: 1px solid rgba(245, 130, 32, 0.35);
+      border-radius: 999px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #dce6f5;
+      margin-bottom: 28px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .about {
+      background: var(--light);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .about-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 1.5rem;
+    }
+
+    .about-card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .point {
+      background: #eef4fb;
+      border-left: 4px solid var(--secondary);
+      padding: 16px;
+      border-radius: 12px;
+    }
+
+    .point strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    .about-image img {
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .services-grid,
+    .gallery-grid,
+    .testimonial-grid,
+    .faq-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(15, 39, 71, 0.06);
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(245, 130, 32, 0.12);
+      color: var(--secondary);
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+      font-weight: bold;
+    }
+
+    .service-card h3 {
+      color: var(--primary);
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .service-card p {
+      color: var(--muted);
+    }
+
+    .gallery {
+      background: var(--light);
+    }
+
+    .gallery-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      background: linear-gradient(to top, rgba(10, 27, 49, 0.92), transparent);
+      color: var(--white);
+      padding: 20px;
+    }
+
+    .gallery-caption h4 {
+      margin-bottom: 6px;
+    }
+
+    .testimonial-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 26px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 39, 71, 0.05);
+    }
+
+    .stars {
+      color: var(--secondary);
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-card p {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .testimonial-card h4 {
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .testimonial-card span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .faq {
+      background: var(--light);
+    }
+
+    .faq-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 6px 20px rgba(15, 39, 71, 0.05);
+    }
+
+    .faq-item h4 {
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-info,
+    .contact-form {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+      color: var(--primary);
+      margin-bottom: 18px;
+      font-size: 1.4rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-list div {
+      padding: 14px 16px;
+      background: #f7f9fc;
+      border-radius: 12px;
+      color: var(--text);
+    }
+
+    .contact-list strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-form form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--secondary);
+      box-shadow: 0 0 0 3px rgba(245, 130, 32, 0.15);
+    }
+
+    .contact-form textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .map-section iframe {
+      width: 100%;
+      height: 420px;
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    footer {
+      background: var(--primary-dark);
+      color: #d7e2f0;
+      padding: 28px 0;
+      text-align: center;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-size: 1.6rem;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+      z-index: 999;
+      transition: transform 0.3s ease;
+    }
+
+    .whatsapp-float:hover{transform:scale(1.1)}
+.whatsapp-float{display:flex;justify-content:center;align-items:center;font-size:36px}
+
+    @media (max-width: 992px) {
+      .about-grid,
+      .contact-grid,
+      .faq-grid,
+      .services-grid,
+      .gallery-grid,
+      .testimonial-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 16px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+      }
+
+      .about-grid,
+      .contact-grid,
+      .faq-grid,
+      .services-grid,
+      .gallery-grid,
+      .testimonial-grid,
+      .about-points {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 85vh;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .about-image img {
+        min-height: 280px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "PT DEWA BANGUN PERSADA JAYA",
+    "description": "Perusahaan jasa konstruksi, renovasi, dan sewa alat berat.",
+    "telephone": "+62 812-1105-9976",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kabasiran",
+      "addressLocality": "Kec. Parung Panjang",
+      "addressCountry": "ID"
+    },
+    "areaServed": "Indonesia",
+    "url": "https://www.ptdewabangunpersadajaya.com"
+  }
+  </script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="#hero" class="logo">PT <span>DEWA BANGUN</span> PERSADA JAYA</a>
+      <nav class="nav-links">
+        <a href="#hero">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#services">Layanan</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#testimonials">Testimoni</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">Solusi Profesional untuk Proyek Anda</span>
+          <h1>Jasa Konstruksi, Renovasi, dan Sewa Alat Berat Terpercaya</h1>
+          <p>
+            Kami membantu pembangunan proyek skala kecil hingga besar dengan tenaga ahli,
+            peralatan lengkap, standar keselamatan tinggi, dan hasil kerja yang tepat waktu.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Konsultasi Sekarang</a>
+            <a href="#services" class="btn btn-outline">Lihat Layanan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title">Tentang Kami</h2>
+        <p class="section-subtitle">
+          Kami adalah perusahaan yang bergerak di bidang konstruksi, renovasi, dan penyewaan alat berat
+          dengan komitmen pada kualitas, keamanan, dan kepuasan pelanggan.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Mitra Terpercaya untuk Setiap Tahap Pembangunan</h3>
+            <p>
+              PT DEWA BANGUN PERSADA JAYA hadir untuk memberikan solusi menyeluruh mulai dari
+              perencanaan, pelaksanaan konstruksi, renovasi bangunan, hingga penyediaan alat berat
+              untuk kebutuhan proyek industri, komersial, maupun residensial.
+            </p>
+            <p>
+              Dengan tim berpengalaman dan sistem kerja profesional, kami memastikan setiap proyek
+              berjalan efisien, aman, dan sesuai target.
+            </p>
+
+            <div class="about-points">
+              <div class="point">
+                <strong>Profesional</strong>
+                Tim ahli berpengalaman di berbagai jenis proyek.
+              </div>
+              <div class="point">
+                <strong>Tepat Waktu</strong>
+                Pengerjaan terukur dengan manajemen proyek yang rapi.
+              </div>
+              <div class="point">
+                <strong>Berkualitas</strong>
+                Material dan hasil kerja sesuai standar terbaik.
+              </div>
+              <div class="point">
+                <strong>Responsif</strong>
+                Layanan cepat untuk konsultasi dan kebutuhan proyek.
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80" alt="Tim konstruksi profesional di lokasi proyek" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title">Layanan Kami</h2>
+        <p class="section-subtitle">
+          Layanan terintegrasi untuk mendukung proyek pembangunan, pembaruan bangunan, dan kebutuhan alat berat Anda.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">01</div>
+            <h3>Konstruksi Bangunan</h3>
+            <p>
+              Pembangunan rumah, gedung komersial, gudang, pabrik, dan infrastruktur dengan perencanaan matang dan eksekusi profesional.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">02</div>
+            <h3>Renovasi & Remodeling</h3>
+            <p>
+              Renovasi rumah, kantor, toko, dan bangunan lain untuk meningkatkan fungsi, estetika, dan nilai properti.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">03</div>
+            <h3>Sewa Alat Berat</h3>
+            <p>
+              Menyediakan excavator, bulldozer, crane, vibro roller, dan alat berat lainnya dengan operator berpengalaman.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">04</div>
+            <h3>Pekerjaan Sipil</h3>
+            <p>
+              Layanan pekerjaan jalan, drainase, pondasi, pemadatan lahan, hingga pekerjaan struktur dan utilitas proyek.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">05</div>
+            <h3>Desain & Perencanaan</h3>
+            <p>
+              Konsultasi desain, gambar kerja, estimasi biaya, dan perencanaan proyek agar pelaksanaan berjalan lebih efektif.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">06</div>
+            <h3>Maintenance Bangunan</h3>
+            <p>
+              Pemeliharaan berkala untuk bangunan komersial maupun residensial agar tetap aman, nyaman, dan optimal digunakan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Galeri Proyek</h2>
+        <p class="section-subtitle">
+          Beberapa dokumentasi proyek yang mencerminkan kualitas kerja, ketelitian, dan profesionalisme tim kami.
+        </p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1512207846876-bb54ef5056fe?auto=format&fit=crop&w=1200&q=80" alt="Proyek pembangunan gedung modern" />
+            <div class="gallery-caption">
+              <h4>Pembangunan Gedung</h4>
+              <p>Proyek konstruksi gedung komersial modern.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80" alt="Proyek renovasi bangunan rumah dan kantor" />
+            <div class="gallery-caption">
+              <h4>Renovasi Bangunan</h4>
+              <p>Pembaruan tampilan dan fungsi bangunan.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?auto=format&fit=crop&w=1200&q=80" alt="Alat berat untuk kebutuhan proyek konstruksi" />
+            <div class="gallery-caption">
+              <h4>Sewa Alat Berat</h4>
+              <p>Dukungan alat berat lengkap untuk berbagai proyek.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">Testimoni Klien</h2>
+        <p class="section-subtitle">
+          Kepercayaan klien menjadi bukti nyata komitmen kami terhadap kualitas layanan dan hasil kerja.
+        </p>
+
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              Pekerjaan renovasi kantor berjalan sangat rapi dan sesuai jadwal. Komunikasi tim juga cepat dan profesional.
+            </p>
+            <h4>Andi Prasetyo</h4>
+            <span>Manajer Operasional</span>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              Kami puas dengan layanan sewa alat beratnya. Unit dalam kondisi baik dan operator sangat berpengalaman.
+            </p>
+            <h4>Rina Mahardika</h4>
+            <span>Project Coordinator</span>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              Hasil pembangunan gudang kami sangat memuaskan. Pengerjaan cepat, aman, dan kualitasnya bagus.
+            </p>
+            <h4>Budi Santoso</h4>
+            <span>Pemilik Usaha</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-subtitle">
+          Beberapa pertanyaan yang paling sering diajukan oleh calon klien kami.
+        </p>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>Apakah melayani proyek skala kecil dan besar?</h4>
+            <p>Ya, kami melayani proyek residensial, komersial, industri, hingga pekerjaan sipil dengan skala yang menyesuaikan kebutuhan klien.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Apakah bisa konsultasi sebelum proyek dimulai?</h4>
+            <p>Tentu. Kami menyediakan konsultasi awal untuk memahami kebutuhan, anggaran, dan ruang lingkup pekerjaan Anda.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Alat berat apa saja yang tersedia untuk disewa?</h4>
+            <p>Kami menyediakan berbagai alat seperti excavator, bulldozer, crane, wheel loader, vibro roller, dan unit lainnya sesuai ketersediaan.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Apakah tersedia operator untuk alat berat?</h4>
+            <p>Ya, kami dapat menyediakan operator berpengalaman agar pekerjaan lebih aman, efisien, dan sesuai standar operasional.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Berapa lama estimasi pengerjaan proyek?</h4>
+            <p>Durasi proyek bergantung pada jenis pekerjaan, luas area, dan tingkat kompleksitas. Kami akan memberikan estimasi setelah survei dan diskusi awal.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>Wilayah mana saja yang dilayani?</h4>
+            <p>Kami melayani berbagai wilayah di Indonesia dan dapat menyesuaikan cakupan kerja sesuai kebutuhan proyek Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Kontak Kami</h2>
+        <p class="section-subtitle">
+          Hubungi kami untuk konsultasi proyek, permintaan penawaran harga, atau kebutuhan sewa alat berat.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Informasi Perusahaan</h3>
+            <div class="contact-list">
+              <div>
+                <strong>Alamat</strong>
+                Kabasiran, Kec. Parung Panjang, Kabupaten Bogor, Jawa Barat
+              </div>
+              <div>
+                <strong>Telepon</strong>
+                +62 812-1105-9976
+              </div>
+              <div>
+                <strong>Email</strong>
+                ptdewabangunpersada@gmail.com
+              </div>
+              <div>
+                <strong>Jam Operasional</strong>
+                Senin - Sabtu, 08.00 - 17.00
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3>Kirim Pesan</h3>
+            <form>
+              <input type="text" name="name" placeholder="Nama Lengkap" required />
+              <input type="email" name="email" placeholder="Email" required />
+              <input type="tel" name="phone" placeholder="Nomor Telepon" required />
+              <textarea name="message" placeholder="Tulis kebutuhan proyek Anda..." required></textarea>
+              <button type="submit" class="btn btn-primary">Kirim Sekarang</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section map-section" id="maps">
+      <div class="container">
+        <h2 class="section-title">Lokasi Kami</h2>
+        <p class="section-subtitle">
+          Temukan kantor kami dengan mudah melalui peta di bawah ini.
+        </p>
+        <iframe src="https://www.google.com/maps/embed?pb=!4v1783407901105!6m8!1m7!1sXoyQc8B5V-9Ul2mb8lLc3g!2m2!1d-6.357390435223386!2d106.5818429165893!3f190.95!4f7.769999999999996!5f0.7820865974627469" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
+          loading="lazy"
+          allowfullscreen=""
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Maps Lokasi Perusahaan">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 PT DEWA BANGUN PERSADA JAYA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/6281211059976?text=Halo%20PT%20DEWA%20BANGUN%20PERSADA%20JAYA,%20saya%20ingin%20konsultasi." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp" title="Hubungi via WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+</body>
+</html>
